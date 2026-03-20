@@ -3,6 +3,9 @@ import {FC, ForwardRefExoticComponent, SVGProps} from 'react';
 
 import {IconProps} from '../components/Icon/Icon';
 
+debugger;
+console.log(LOL);
+
 export interface HomepageMeta {
   title: string;
   description: string;
